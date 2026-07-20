@@ -3,9 +3,9 @@
 ## 1. Project Title and General Information
 - **Project Name:** Thesis Management System  
 - **Full Name:** Nadia Esmaeili  
-- **Student ID:** 402103231  
-- **National ID:** 0110530659  
-- **Repository Address:** https://github.com/nadiasemaeili18/thesis-management-system  
+- **Student ID:** 2222222  
+- **National ID:** 11111111  
+- **Repository Address:** https://github.com/NadiaEsmaeili83/Thesis-Management-System 
 
 ## 2. Project Overview 
 ### Project Goal
